@@ -31,6 +31,6 @@ int main(void){
 void retardo(void){
 
     uint32_t contador;
-    for(contador =0 ; contador<6000000; contador++){};
+    for(contador =0 ; contador<30000; contador++){};
 
 }
